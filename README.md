@@ -39,14 +39,14 @@ are added by dropping `.webp` files in `/public/blueprints/` and extending
 ## Local Setup
 
 ### Requirements
-- Node.js 18+
+- Node.js 20.19+ (20.x) or 22.12+
 - npm
 - Rust toolchain (only for the Tauri build)
 
 ### Installation
 
 ```bash
-npm install
+npm ci
 npm start
 ```
 
